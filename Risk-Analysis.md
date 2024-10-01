@@ -4,7 +4,7 @@ When implementing a barcode scanning feature to create a virtual fridge in your 
 
 #### 1. **Technical Risks**
    - **Unfamiliar Technology**:
-     - **Barcode Scanning**: Implementing barcode scanning may require specific SDKs or libraries (e.g., Google ML Kit, ZXing, etc.). If the team is unfamiliar with these, it could introduce delays in learning and integrating these tools.
+     - **Barcode Scanning**: Implementing barcode scanning may require specific SDKs or libraries (e.g., [Google ML Kit](https://developers.google.com/ml-kit/vision/barcode-scanning/android), ZXing, etc.). If the team is unfamiliar with these, it could introduce delays in learning and integrating these tools.
      - **Risk Mitigation**: Assign time for research and prototyping. Use well-documented libraries and test early.
 
    - **Barcode Database/API**:
