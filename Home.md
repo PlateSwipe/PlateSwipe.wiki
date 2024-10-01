@@ -1,6 +1,6 @@
 Welcome to the PlateSwipe wiki!
 # Table of Content
 - [Code Review Process](https://github.com/PlateSwipe/PlateSwipe/wiki/Code-review-Processe)
-- [Branch Naming Convetions](https://github.com/PlateSwipe/PlateSwipe/wiki/Branch-Naming-Conventions)
+- [Branch Naming Conventions](https://github.com/PlateSwipe/PlateSwipe/wiki/Branch-Naming-Conventions)
 - [Merge & Conflict resolution](https://github.com/PlateSwipe/PlateSwipe/wiki/Merge-&-Conflict-resolution)
 - [Risk Analysis Bar code scanning](https://github.com/PlateSwipe/PlateSwipe/wiki/Risk-Analysis)
