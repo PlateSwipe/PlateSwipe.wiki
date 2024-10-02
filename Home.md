@@ -4,3 +4,4 @@ Welcome to the PlateSwipe wiki!
 - [Branch Naming Conventions](https://github.com/PlateSwipe/PlateSwipe/wiki/Branch-Naming-Conventions)
 - [Merge & Conflict resolution](https://github.com/PlateSwipe/PlateSwipe/wiki/Merge-&-Conflict-resolution)
 - [Risk Analysis Bar code scanning](https://github.com/PlateSwipe/PlateSwipe/wiki/Risk-Analysis)
+- [User Stories](https://github.com/PlateSwipe/PlateSwipe/wiki/User-Stories)
