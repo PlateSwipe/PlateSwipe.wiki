@@ -6,3 +6,4 @@ Welcome to the PlateSwipe wiki!
 - [Risk Analysis Bar code scanning](https://github.com/PlateSwipe/PlateSwipe/wiki/Risk-Analysis)
 - [User Stories](https://github.com/PlateSwipe/PlateSwipe/wiki/User-Stories)
 - [Time Budget Example](https://github.com/PlateSwipe/PlateSwipe/wiki/Time-Budget-Example)
+- [Feature Development](https://github.com/PlateSwipe/PlateSwipe/wiki/Feature-development)
