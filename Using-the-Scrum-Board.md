@@ -15,27 +15,27 @@ Here is a quick explanation of how to add tasks to the board.
 ## Task Properties
 ### Status
 One of the following:
-> Product Backlog: for user stories
-> Sprint Backlog: for the tasks to be done in the current sprint
-> In Development: tasks currently being worked on by someone
-> In Review: tasks that are waiting for a review
-> Done in S1: tasks done in sprint 1
+- Product Backlog: for user stories
+- Sprint Backlog: for the tasks to be done in the current sprint
+- In Development: tasks currently being worked on by someone
+- In Review: tasks that are waiting for a review
+- Done in S1: tasks done in sprint 1
 
 ### Sprint
 Simply the number of the sprint.
 
 ### Task Type
 One of the following:
-> Frontend: Anything related to view/UI
-> Backend: Anything related to the model or view model
-> Design: task that change the direction of the app ex: Figma tasks, user stories
-> Config: tasks that change the function of the repo, ex changes to resources, libraries, readme, CI
-> Other: an uncategorized task
+- Frontend: Anything related to view/UI
+- Backend: Anything related to the model or view model
+- Design: task that change the direction of the app ex: Figma tasks, user stories
+- Config: tasks that change the function of the repo, ex changes to resources, libraries, readme, CI
+- Other: an uncategorized task
 
 ### Priority
-> P0 is currently essential to the app, should be finished this sprint
-> P1 is not essential, but still fairly important
-> P2 is additional, doesn't need to be done necessarily this sprint
+- P0 is currently essential to the app, should be finished this sprint
+- P1 is not essential, but still fairly important
+- P2 is additional, doesn't need to be done necessarily this sprint
 
 ### Nature
 Say if this is either a sprint task or a user story.
