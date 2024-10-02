@@ -1,8 +1,8 @@
 # Using Scrum Board
 The scrum board is where we will be organizing our sprints. The board is separated into 3 views:
-* [the global view](#global_view)
-* [the sprint view](#sprint_view)
-* [the personal tasks view](#my_tasks_view)
+* the global view
+* the sprint view
+* the personal tasks view
 
 ## Adding Tasks
 Here is a quick explanation of how to add tasks to the board.
