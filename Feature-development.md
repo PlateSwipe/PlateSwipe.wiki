@@ -60,7 +60,7 @@ Make regular commits to save your progress. Here’s how:
    git add path/to/file
    ```
 
-2. **Make a commit** with a descriptive message using Conventional Commits format:
+2. **Make a commit** with a descriptive message using [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) format:
 
    ```bash
    git commit -m "feat: add Google authentication"
