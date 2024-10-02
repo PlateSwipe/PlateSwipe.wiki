@@ -90,10 +90,11 @@ Explanation:
 
    **Note**: Ensure you are comparing **your branch** with the `main` or `develop` branch (depending on your workflow).
 
-4. Fill in the details of the PR:
+4. Fill in the details of the [PR](https://github.com/PlateSwipe/PlateSwipe/blob/main/.github/PULL_REQUEST_TEMPLATE.md):
    - **Title**: Short and precise (similar to your commit message).
    - **Description**: Detail the changes you made. Mention any issues or tasks resolved (e.g., `Fixes #123`).
    - **Assign reviewers**: Choose team members to review your code.
+  
 
 5. Click **Create Pull Request**.
 
