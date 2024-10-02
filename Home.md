@@ -5,3 +5,4 @@ Welcome to the PlateSwipe wiki!
 - [Merge & Conflict resolution](https://github.com/PlateSwipe/PlateSwipe/wiki/Merge-&-Conflict-resolution)
 - [Risk Analysis Bar code scanning](https://github.com/PlateSwipe/PlateSwipe/wiki/Risk-Analysis)
 - [User Stories](https://github.com/PlateSwipe/PlateSwipe/wiki/User-Stories)
+- [Time Budget Example](https://github.com/PlateSwipe/PlateSwipe/wiki/Time-Budget-Example)
