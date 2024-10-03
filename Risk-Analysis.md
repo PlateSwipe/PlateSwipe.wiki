@@ -56,7 +56,7 @@ When implementing a barcode scanning feature to create a virtual fridge in your 
      - **Risk**: If you rely on a particular API provider for barcode data, you might be locked into that vendor’s ecosystem, making it difficult to switch later on if prices rise or the service degrades.
      - **Risk Mitigation**: Explore using multiple APIs for redundancy or maintain an internal database for critical items.
 
-
+---
 ### Risk Assessment for Personalization Algorithm:
 
 When implementing a personalization algorithm to display a swipe-based list in your app, several risks and friction points could arise. Below is a detailed analysis of potential risks, categorized by technical, user experience, and operational aspects:
