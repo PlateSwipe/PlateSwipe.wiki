@@ -1,5 +1,3 @@
-# Risk Analysis 
-
 ## Table of Contents
 - [Risk Assessment for Barcode Scanning Feature](#risk-assessment-for-barcode-scanning-feature)
 - [Risk Assessment for Personalization Algorithm](#risk-assessment-for-personalization-algorithm)
