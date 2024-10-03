@@ -1,3 +1,9 @@
+# Risk Analysis 
+
+## Table of Contents
+- [Risk Assessment for Barcode Scanning Feature](#risk-assessment-for-barcode-scanning-feature)
+- [Risk Assessment for Personalization Algorithm](#risk-assessment-for-personalization-algorithm)
+
 ### Risk Assessment for Barcode Scanning Feature:
 
 When implementing a barcode scanning feature to create a virtual fridge in your app, several risks and friction points could arise. Below is a detailed analysis of potential risks, categorized by technical, user experience, and operational aspects:
