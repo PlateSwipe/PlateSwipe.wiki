@@ -41,7 +41,11 @@ One of the following:
 - P2 is additional, doesn't need to be done necessarily this sprint
 
 ### Nature
-Say if this is either a sprint task or a user story.
+Either a:
+- User story
+- Bug, for fixing or reporting bugs
+- Feature, working on features
+- Technical Task, more general things like  working on the CI
 
 ### Epic
 The user story or feature this task contributes to.
