@@ -59,3 +59,12 @@ Here are stories that concern single ingredients, ex. modifying them. Adding and
 - As a inventory manager, I want to be able to enter the expiry date of my ingredients from my virtual fridge, so that the app can notify me that my ingredients are expired or will expire. [P2]
 - As an inventory manager, I want to be able to edit ingredients from my virtual fridge, so that once I can change the quantity or other properties. [P1]
 - As a curious user, I want to be able to look at information about my ingredients that I entered or came with the ingredient to know if I will use it to cook or potentialy buy more. [P2]
+
+## Account Page
+Here we keep all the user stories pertaining to the account page functionality.
+
+- As a user, I want to see an overview of my account on the account page, so that I can easily manage my activities. [P0]
+- As a user, I want to have a tab for my liked recipes, so that I can quickly access the recipes I’ve shown interest in. [P2]
+- As a user, I want to have a tab for my posted recipes, so that I can easily review and manage the recipes I have contributed. [P2]
+- As a user, I want a button to access my account details, so that I can update my information as needed. [P1]
+
