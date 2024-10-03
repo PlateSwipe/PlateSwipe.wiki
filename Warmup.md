@@ -73,8 +73,8 @@ During this meeting you should:
 - [x] For each Sprint, one of you will have to be Scrum Master and another be Product Owner.  Discuss how you want to rotate these roles, such that each team member gets as much practice with these roles as possible.  (In SwEnt, the SM and PO will also be Developers during the Sprint, just not at 100%.)
 
 **2. Risk Planning :**
--[x] Identify potential risks early on, such as unfamiliar technology, and document them.
--[x] Consider whether the team has the necessary knowledge and resources to overcome these risks (e.g., finding and using an API for the idea you want to implement). Evaluate factors such as whether the API is publicly available, its cost, whether it meets the project's requirements, and if it can be easily integrated into your solution.
+- [x] Identify potential risks early on, such as unfamiliar technology, and document them.
+- [x] Consider whether the team has the necessary knowledge and resources to overcome these risks (e.g., finding and using an API for the idea you want to implement). Evaluate factors such as whether the API is publicly available, its cost, whether it meets the project's requirements, and if it can be easily integrated into your solution.
 
 **3. Plan Sprint 1**
 
