@@ -5,6 +5,6 @@ Welcome to the PlateSwipe wiki!
 - [Merge & Conflict resolution](https://github.com/PlateSwipe/PlateSwipe/wiki/Merge-&-Conflict-resolution)
 - [Risk Analysis](https://github.com/PlateSwipe/PlateSwipe/wiki/Risk-Analysis)
 - [User Stories](https://github.com/PlateSwipe/PlateSwipe/wiki/User-Stories)
-- [Scrum Board]()
+- [Scrum Board](https://github.com/PlateSwipe/PlateSwipe/wiki/Using-the-Scrum-Board)
 - [Time Budget Example](https://github.com/PlateSwipe/PlateSwipe/wiki/Time-Budget-Example)
 - [Feature Development](https://github.com/PlateSwipe/PlateSwipe/wiki/Feature-development)
