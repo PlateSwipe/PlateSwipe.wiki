@@ -20,7 +20,6 @@
 ---
 
 ### Persona 2: *David García - The Family Cook*
-![David Garcia](https://ibb.co/cQSgHyj)
 - **Age**: 40
 - **Occupation**: School Teacher
 - **Tech-savviness**: Medium
