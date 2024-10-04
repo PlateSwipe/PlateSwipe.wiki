@@ -2,7 +2,7 @@
 - **Age**: 32
 - **Occupation**: Marketing Manager
 - **Tech-savviness**: High
-- **Location**: San Francisco, CA
+- **Location**: Paris, France
 - **Profile**: Lily is a health-conscious professional who struggles to balance her demanding career with her desire to cook healthy meals. She loves exploring new recipes but often feels too pressed for time to cook, leading her to resort to takeout or ultra-processed meals. Lily values convenience and efficiency, so she relies on technology to simplify her life. She's focused on meal planning that suits her budget and enjoys trying out recipes from different cuisines.
 - **Motivations**:
   - Wants to find quick and easy recipes for healthy meals.
@@ -23,7 +23,7 @@
 - **Age**: 40
 - **Occupation**: School Teacher
 - **Tech-savviness**: Medium
-- **Location**: Austin, TX
+- **Location**: Madrid, Spain
 - **Profile**: David is a family-oriented individual who loves cooking for his wife and two children. Although he enjoys trying out new recipes, his busy lifestyle as a teacher means he’s often short on time. David is conscious of both time and budget, preferring recipes that use ingredients he already has on hand. He manages the grocery shopping for the family and likes to have an organized view of the fridge’s contents to avoid food waste.
 - **Motivations**:
   - Wants to discover family-friendly meals that are quick to prepare.
@@ -44,7 +44,7 @@
 - **Age**: 21
 - **Occupation**: Computer Science Student
 - **Tech-savviness**: High
-- **Location**: New York, NY
+- **Location**: Lausanne, Switzerland
 - **Profile**: Sophie is a full-time university student juggling classes, assignments, and a part-time job. She enjoys cooking but has limited time to prepare meals due to her busy schedule. As a student on a tight budget, she tries to minimize food waste and save money on groceries. Sophie loves quick, affordable, and healthy recipes that fit her lifestyle and help her stay focused during her long study hours.
 - **Motivations**:
   - Wants quick and easy recipes that fit her limited time and budget.
