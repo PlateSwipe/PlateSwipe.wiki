@@ -7,7 +7,7 @@ Shows the current sprint tasks.
 * the personal tasks view:
 Shows only the tasks assigned to you.
 
-> ⚠️ **Warning:** If you modify a filter in a view, do not save it as it will apply to everyone.
+> ⚠️ If you modify a filter in a view, do not save it as it will apply to everyone.
 
 ## Adding Tasks
 Here is a quick explanation of how to add tasks to the board.
