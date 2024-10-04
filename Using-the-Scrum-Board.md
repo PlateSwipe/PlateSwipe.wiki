@@ -52,3 +52,7 @@ The user story or feature this task contributes to.
 
 ### Estimated and Actual time
 Before doing a task give an estimate of how much time it will take you to finish the task. Once you've finished the task, simply give the actual time it took.
+
+### User Story Issue Number
+It's important to relate a task to  it's user story to check what has been done and what is to do to complete it.
+The number corresponds to the one the number of the issue corresponding to the user story. 
