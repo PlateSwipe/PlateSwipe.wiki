@@ -8,3 +8,4 @@ Welcome to the PlateSwipe wiki!
 - [Scrum Board](https://github.com/PlateSwipe/PlateSwipe/wiki/Using-the-Scrum-Board)
 - [Time Budget Example](https://github.com/PlateSwipe/PlateSwipe/wiki/Time-Budget-Example)
 - [Feature Development](https://github.com/PlateSwipe/PlateSwipe/wiki/Feature-development)
+- [Persona](https://github.com/PlateSwipe/PlateSwipe/wiki/Persona)
