@@ -1,8 +1,8 @@
 # Using Scrum Board
 The scrum board is where we will be organizing our sprints. The board is separated into 3 views:
-* the global view: 
+* The global view: 
 Shows every task in it's status column, allowing us to transfer the task from one to another and visualize the current state of the project.
-* the sprint view:
+* the Current sprint view:
 Shows the current sprint tasks.
 * the personal tasks view:
 Shows only the tasks assigned to you.
@@ -21,10 +21,10 @@ Here is a quick explanation of how to add tasks to the board.
 ### Status
 One of the following:
 - Product Backlog: for user stories
-- Sprint Backlog: for the tasks to be done in the current sprint
+- Sprint Backlog: for the tasks to be done for a certain user story or just to be done
 - In Development: tasks currently being worked on by someone
 - In Review: tasks that are waiting for a review
-- Done in S1: tasks done in sprint 1
+- Done: tasks that are done
 
 ### Sprint
 Simply the number of the sprint.
@@ -55,6 +55,9 @@ The user story or feature this task contributes to.
 ### Estimated and Actual time
 Before doing a task give an estimate of how much time it will take you to finish the task. Once you've finished the task, simply give the actual time it took.
 
+### Sprint
+The number of the sprint this task belongs to.
+
 ### User Story Issue Number
 It's important to relate a task to  it's user story to check what has been done and what is to do to complete it.
-The number corresponds to the one the number of the issue corresponding to the user story. 
+The number corresponds to the one the number of the issue corresponding to the user story.
