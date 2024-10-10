@@ -1,5 +1,4 @@
-# Stand-Up Meeting
-## Team PlateSwipe
+# Team PlateSwipe
 
 
 ## Sprint 1
@@ -19,3 +18,20 @@
 - Schedule a meeting with the developer responsible for navigation implementation to discuss progress and any blockers.
 - Review CI logs to identify failing tests or issues. Collaborate with the team to prioritize fixing these tests to ensure CI passes.
 - Read additional documentation on fragments to deepen understanding. If challenges persist, seek help from an experienced person or ask for assistance in Ed.
+
+## Date 10-Oct-2024
+
+| Team Member | What did I work on? | What am I going to work on? | What issues are blocking me? |
+|-------------|----------------------|-------------------------------|-------------------------------|
+| Youcef      | Improving sign-in screen tests and coverage. | Helping other teammates (as Scrum Master) and preparing the Sprint Review (reviewing PR check on the Scrum board). | Unable to achieve 80% coverage (do not know how to adequately mock and test API calls). |
+| Richard     | Work on the Design on Figma               | Sign-in screen and adding text for the recipe view. | None.                        |
+| Ylan        | Worked on the camera part with Erik (not the scanner). | Finishing the test for the camera, writing wiki documentation for the [string resources best practices.](https://medium.com/@sourav.bh/best-practices-for-using-string-resources-in-android-c947fdd1606a) | Implementing tests (mocking, etc.). |
+| Erik        | Assisted Ylan with the implementation of the camera, implemented some tests. | Implementing more tests to improve coverage. | Implementing tests (mock class representing camera permissions). |
+| Anas        | Resolving dependency issues and modifying the implementation of the bottom navigation. | Implementing tests and fixing CI. | None.                        |
+| Adrien      | Main screen implementation. | Testing the MainScreen, helping Richard finish the Figma (sign-in screen, adding text for the recipe). | Waiting for the navigation to be completed, tested, and pushed to main. |
+
+## How will we remove impediments (blockers) mentioned above?
+- Schedule a meeting with the developer responsible for navigation implementation to discuss progress and any blockers.
+- Review CI logs to identify failing tests or issues. Collaborate with the team to prioritize fixing these tests to ensure CI passes.
+- Read additional documentation on fragments to deepen understanding. If challenges persist, seek help from an experienced person or ask for assistance in Ed.
+
