@@ -9,3 +9,4 @@ Welcome to the PlateSwipe wiki!
 - [Time Budget Example](https://github.com/PlateSwipe/PlateSwipe/wiki/Time-Budget-Example)
 - [Feature Development](https://github.com/PlateSwipe/PlateSwipe/wiki/Feature-development)
 - [Persona](https://github.com/PlateSwipe/PlateSwipe/wiki/Persona)
+- [Stand-up Meeting](https://github.com/PlateSwipe/PlateSwipe/wiki/Stand%E2%80%90Up-Meeting) 
