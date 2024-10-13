@@ -20,6 +20,8 @@ Here we keep all the user stories pertaining to recipes
 
 - As a budget savy user, I want to be able to see if I already have some ingredients for a recipe I'm interested in, this way I can avoid buying the same ingredients twice and get a more accurate idea of the costs of the recipe [P2]
 - As a cook, I want to be able to see a recipe's list of ingredients, so that I can know what to add to my fridge to cook it [P1]
+- As a knowledgeable cook, I would like to search for a recipe by name, as it's easier for me to find them that way [P0]
+- As a picky eater, I want to set filters on the recipes I would be given through search or any other way to better suit my needs [P1]
 
 ### Scrolling Recipes
 These talk about the scrolling screen and the user's interactions and views of it.
