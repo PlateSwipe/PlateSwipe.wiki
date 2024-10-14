@@ -69,4 +69,15 @@ Here we keep all the user stories pertaining to the account page functionality.
 - As a user, I want to have a tab for my liked recipes, so that I can quickly access the recipes I’ve shown interest in. [P2]
 - As a user, I want to have a tab for my posted recipes, so that I can easily review and manage the recipes I have contributed. [P2]
 - As a user, I want a button to access my account details, so that I can update my information as needed. [P1]
+Here are user stories for the **Search Categories** feature:
+
+### Search Categories
+- **As a curious cook**, I want to search for recipes by ingredients, so that I can discover meals based on what I already have at home. [P0]
+- **As a dietary-conscious user**, I want to filter search results by dietary preferences (e.g., vegan, gluten-free), so that I can easily find recipes that fit my lifestyle. [P0]
+- **As a budget-conscious user**, I want to search for recipes within a specific price range, so that I can find affordable meal options. [P1]
+- **As a health-conscious user**, I want to search for recipes based on nutritional value (e.g., low-carb, high-protein), so that I can meet my health goals. [P1]
+- **As an experienced cook**, I want to search recipes by difficulty level (easy, medium, hard), so that I can choose meals that match my skills. [P2]
+- **As a time-conscious user**, I want to filter search results by preparation and cooking time, so that I can find quick recipes when I'm in a hurry. [P1]
+- **As a user**, I want to search by recipe name, so that I can quickly find specific dishes I’m familiar with. [P0]
+
 
