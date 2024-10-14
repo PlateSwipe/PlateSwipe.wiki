@@ -79,5 +79,5 @@ Here are user stories for the **Search Categories** feature:
 - **As an experienced cook**, I want to search recipes by difficulty level (easy, medium, hard), so that I can choose meals that match my skills. [P2]
 - **As a time-conscious user**, I want to filter search results by preparation and cooking time, so that I can find quick recipes when I'm in a hurry. [P1]
 - **As a user**, I want to search by recipe name, so that I can quickly find specific dishes I’m familiar with. [P0]
-
+- **As a user**, I want to be able to search for a recipe, so that I can quickly find dishes that interest me without having to scroll through all available options. [P0]
 
