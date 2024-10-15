@@ -10,3 +10,6 @@ Welcome to the PlateSwipe wiki!
 - [Feature Development](https://github.com/PlateSwipe/PlateSwipe/wiki/Feature-development)
 - [Persona](https://github.com/PlateSwipe/PlateSwipe/wiki/Persona)
 - [Stand-up Meeting](https://github.com/PlateSwipe/PlateSwipe/wiki/Stand%E2%80%90Up-Meeting) 
+## Credits
+
+Some sections of this documentation were generated using [ChatGPT](https://www.openai.com/research/chatgpt), an AI language model developed by OpenAI, to improve readability and detail.
