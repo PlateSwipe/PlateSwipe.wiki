@@ -15,7 +15,9 @@ Welcome to the PlateSwipe wiki!
 ## Others
 - [Risk Analysis](https://github.com/PlateSwipe/PlateSwipe/wiki/Risk-Analysis)
 ## Figma
-[M1](https://www.figma.com/design/lWFaH9B1YIkVyy45Cva9yk/M1?node-id=405-523&t=elnTTEsZfcTzemmR-1)
+- [M1](https://www.figma.com/design/lWFaH9B1YIkVyy45Cva9yk/M1?node-id=405-523&t=elnTTEsZfcTzemmR-1)
 ## Credits
 
 Some sections of this documentation were generated using [ChatGPT](https://www.openai.com/research/chatgpt), an AI language model developed by OpenAI, to improve readability and detail.
+
+
