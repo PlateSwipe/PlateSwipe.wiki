@@ -42,7 +42,7 @@ The following concern the users manipulation of it's saved recipes. The saving i
 ### Publishing Recipes
 
 - As a cook, I want to publish recipes, for others to be able to see while scrolling [P0]
-- As a publisher, I would want to see the recipes I have published with it's performance in the algorithm to know if other users like it or not [P0]
+- As a publisher, I would want to see the recipes I have published with it's performance in the algorithm to know if other users like it or not [P3]
 - As a publisher, I want to remove a recipe I published, as I no longer want it to be publicly accessible [P1]
 - As a publisher, I want to be able to modify my recipes to correct mistakes I may have made while writing it. [P2]
 
