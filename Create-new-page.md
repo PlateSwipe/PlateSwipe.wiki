@@ -170,3 +170,25 @@ Here is an example of testing side effect of a ViewModel, with coroutines:
     assertEquals(currentRecipe, recipesViewModel.currentRecipe.value)
   }
 ```
+### themes
+
+1. Color Usage
+- onPrimary, onSecondary, onTertiary: These colors are used for font colors in your UI. They ensure that text remains readable against the backgrounds.
+- Primary, Secondary, Tertiary: These colors are used for the backgrounds and composable colors. Use these for buttons, cards, and other UI elements to maintain consistency with the overall theme.
+
+All colors are defined in com/android/sample/ui/theme/Theme.kt. If you need to add colors, please consult with the team first.
+
+2. Typography
+For font styling, utilize the Typography defined in com/android/sample/ui/theme/Type.kt. This provides a consistent approach to text styles across your app.
+
+3. Example Usage
+Here’s an example of how to apply the theme colors and typography in a text composable:
+
+```kotlin
+Text(
+    text = "Your Text Here",
+    style = MaterialTheme.typography.bodyLarge,
+    color = MaterialTheme.colorScheme.onSecondary
+)
+```
+In this example, bodyLarge sets the font style, while onSecondary defines the text color, ensuring it is readable against its background.
