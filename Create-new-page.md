@@ -192,3 +192,6 @@ Text(
 )
 ```
 In this example, bodyLarge sets the font style, while onSecondary defines the text color, ensuring it is readable against its background.
+
+### Icons and images
+Download locally all icons or images you used for the UI
