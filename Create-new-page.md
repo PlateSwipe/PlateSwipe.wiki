@@ -3,7 +3,7 @@
 Define a new composable function that will represent the UI of the new page and define the MyPrincipalComposable() function that contains the core UI logic. Follow the given structure :
 ```kotlin 
 @Composable
-fun MYNewPage() {
+fun MYNewPage(navigationActions: NavigationActions) {
   val selectedItem = navigationActions.currentRoute()
 
   Scaffold(
@@ -23,11 +23,11 @@ fun MYNewPage() {
             tabList = LIST_TOP_LEVEL_DESTINATIONS,
             selectedItem = selectedItem)
       }) { paddingValues ->
-        MyPrincipalComposable()
+        MyPrincipalComposable(paddingValues)
       }
 }
 @Composable
-fun MyPrincipalComposable() {...} 
+fun MyPrincipalComposable(paddingValues: PaddingValues) {...} 
 ```
 # Instruction
 ## Support Multiple Device Sizes
