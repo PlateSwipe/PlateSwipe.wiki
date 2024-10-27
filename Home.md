@@ -5,6 +5,7 @@ Welcome to the PlateSwipe wiki!
 - [Branch Naming Conventions](https://github.com/PlateSwipe/PlateSwipe/wiki/Branch-Naming-Conventions)
 - [Merge & Conflict resolution](https://github.com/PlateSwipe/PlateSwipe/wiki/Merge-&-Conflict-resolution)
 - [Feature Development](https://github.com/PlateSwipe/PlateSwipe/wiki/Feature-development)
+- [Create New Screen](https://github.com/PlateSwipe/PlateSwipe/wiki/Create-new-page)
 ## Organisation
 - [Scrum Board](https://github.com/PlateSwipe/PlateSwipe/wiki/Using-the-Scrum-Board)
 - [Time Budget Example](https://github.com/PlateSwipe/PlateSwipe/wiki/Time-Budget-Example)
