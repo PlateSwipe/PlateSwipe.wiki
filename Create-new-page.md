@@ -1,30 +1,15 @@
 # How to Create a New Page in the App
 ## Create a Composable Function and a UI composable method
-Define a new composable function that will represent the UI of the new page and define the MyPrincipalComposable() function that contains the core UI logic. Follow the given structure :
+Define a new composable function that will represent the UI of the new page and define the MyPrincipalComposable() function that contains the core UI logic. Follow the given structure with the `PlateSwipeScaffold` method:
 ```kotlin 
 @Composable
 fun MYNewPage(navigationActions: NavigationActions) {
   val selectedItem = navigationActions.currentRoute()
 
-  Scaffold(
-      modifier = Modifier.fillMaxWidth(),
-      topBar = {
-        TopAppBar(
-            title = { Text("PlateSwipe") },
-            colors =
-                TopAppBarDefaults.topAppBarColors(
-                    containerColor = MaterialTheme.colorScheme.background,
-                ),
-            modifier = Modifier.testTag("topBar"))
-      },
-      bottomBar = {
-        BottomNavigationMenu(
-            onTabSelect = { tab -> navigationActions.navigateTo(tab) },
-            tabList = LIST_TOP_LEVEL_DESTINATIONS,
-            selectedItem = selectedItem)
-      }) { paddingValues ->
-        MyPrincipalComposable(paddingValues)
-      }
+  PlateSwipeScaffold(navigationActions, selectedItem, showBackArrow = false,
+        content = { padding ->
+            MyPrincipalComposable(padding)
+        })
 }
 @Composable
 fun MyPrincipalComposable(paddingValues: PaddingValues) {...} 
