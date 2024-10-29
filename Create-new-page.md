@@ -30,6 +30,11 @@ take a look at it: https://stackoverflow.com/questions/58650272/weights-in-jetpa
 
 - Use devices with different size for testing.
 
+## Utility functions
+There are a few composables you should use in your project:
+- RecipeList, if you want to show a list of recipes for any reason
+- SearchBar, if you want to show use a search bar for whatever reason
+
 ## Constant 
 - For all values (`Int`, `Double`, ...), define them in a separate constants file (`resources/C`) to ensure they are reusable and easily adjustable. Ensure to always comment in which file they appears: 
 ```kotlin
