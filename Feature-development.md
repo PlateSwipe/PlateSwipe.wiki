@@ -160,10 +160,3 @@ git pull origin main
 git branch -d feature/feature-name
 ```
 
----
-
-### Documentation Location
-
-It is recommended to document this process in the **Wiki** of the GitHub project under a section titled **Contribution Guide** or **Git Workflow**. This guide can ensure that all team members follow the same process and avoid issues related to version control.
-
-This also improves communication and transparency about how code is developed and integrated. 
