@@ -20,6 +20,7 @@ Welcome to the PlateSwipe wiki!
 - [Architecture Diagram](https://www.figma.com/design/lWFaH9B1YIkVyy45Cva9yk/M1?node-id=526-1216&t=JuFdVLhx8xig8xMP-1)
 # Tutorials
 - [GitHub Actions](https://github.com/PlateSwipe/PlateSwipe/wiki/GitHub-Actions)
+- [FireStore](https://github.com/PlateSwipe/PlateSwipe/wiki/Testing-with-the-Firestore-DB)
 ## Credits
 
 Some sections of this documentation were generated using [ChatGPT](https://www.openai.com/research/chatgpt), an AI language model developed by OpenAI, to improve readability and detail.
