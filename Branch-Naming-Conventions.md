@@ -64,13 +64,23 @@ This prefix is used for testing or experimentation purposes. Test branches are n
 - `test/experiment-new-feature`
 - `test/integration-test-setup`
 
+### 7. `ci/`
+This prefix is used exclusively for testing CI/CD workflows. Branches with the `ci/` prefix should be used to modify, test, and troubleshoot different workflow configurations without affecting other branches. These branches are intended for testing purposes and should not be merged into the `main` branch.
+
+**Format**: `ci/<short-description>`
+
+**Example**:
+- `ci/test-release-workflow`
+- `ci/update-android-signing`
+- `ci/github-actions-setup`
+
 ## Examples of Complete Branch Names
 - `feature/123-add-user-login`
 - `bugfix/345-resolve-network-timeout`
 - `chore/update-dependencies`
 - `hotfix/789-patch-security-bug`
 - `release/1.0.0`
+- `ci/test-android-build`
 
 ## Conclusion
 Adhering to these branch naming conventions will help keep the codebase organized, improve collaboration, and make it easier to track the status and purpose of each branch. Please ensure you follow these guidelines whenever creating a new branch.
-
