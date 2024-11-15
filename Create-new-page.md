@@ -185,3 +185,82 @@ In this example, bodyLarge sets the font style, while onSecondary defines the te
 
 ### Icons and images
 Download locally all icons or images you used for the UI
+
+
+## Plate Swipe Button
+The `PlateSwipeButton` is a reusable composable function designed for the **PlateSwipe** app. This button component provides a consistent style for large buttons across various UI screens in the app, ensuring a unified design and user experience.
+
+## Code Usage
+
+### Import Statement
+To use the `PlateSwipeButton`, import it into your Compose UI file:
+```kotlin
+import com.android.sample.ui.utils.PlateSwipeButton
+```
+
+### Parameters
+| Parameter  | Type            | Description                              |
+|------------|-----------------|------------------------------------------|
+| `text`     | `String`        | The text displayed on the button.        |
+| `modifier` | `Modifier`      | A Compose `Modifier` to customize the button's appearance and behavior. |
+| `onClick`  | `() -> Unit`    | A lambda function to define the button's click behavior. |
+
+---
+
+## Example Usage
+
+Below is an example of how to use the `PlateSwipeButton` in a Composable:
+
+```kotlin
+@Composable
+fun ExampleScreen() {
+    PlateSwipeButton(
+        text = "Create Recipe",
+        modifier = Modifier,
+        onClick = { 
+            // Define the action to perform on button click
+            println("Button clicked!")
+        }
+    )
+}
+```
+
+---
+
+## Design Details
+
+1. **Width & Height**:  
+   The button's dimensions are defined by constants:
+   - `BUTTON_WIDTH`: Sets the button's width.
+   - `BUTTON_HEIGHT`: Sets the button's height.
+
+2. **Rounded Corners**:  
+   The corner radius is determined by the `ROUNDED_CORNER_SHAPE` constant, ensuring a polished, modern design.
+
+3. **Colors**:  
+   - **Background**: `MaterialTheme.colorScheme.primary`
+   - **Text Color**: `MaterialTheme.colorScheme.onPrimary`
+
+4. **Typography**:  
+   Text within the button is centered using the `TextAlign.Center` property.
+
+---
+
+## Constants
+The following constants are defined in `C.Dimension.CreateRecipeListInstructionsScreen` and `C.Tag.PlateSwipeButton`:
+
+| Constant Name               | Description                               |
+|-----------------------------|-------------------------------------------|
+| `ROUNDED_CORNER_SHAPE`      | Defines the corner radius for the button. |
+| `BUTTON_WIDTH`              | Sets the width of the button.            |
+| `BUTTON_HEIGHT`             | Sets the height of the button.           |
+
+---
+
+### Best Practices
+- Use `PlateSwipeButton` for all primary actions across the app to maintain visual consistency.
+- Pair with appropriate `onClick` actions relevant to the current screen context.
+- Leverage the `Modifier` parameter to customize placement and alignment in layouts.
+
+
+For any updates or customization needs, refer to the `com.android.sample.ui.utils` package.
