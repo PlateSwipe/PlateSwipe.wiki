@@ -27,3 +27,5 @@
 ![image](https://github.com/user-attachments/assets/c67007ba-eced-4bff-a262-884c645d61f3)
 6. Once you did this you should see your composite index building.
 7. When the index is enabled, **You are all set**
+
+### If you have a more optimal way to create indexes in Firestore let us know!
