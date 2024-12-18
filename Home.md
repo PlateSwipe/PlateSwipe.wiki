@@ -21,7 +21,7 @@ Welcome to the PlateSwipe wiki!
 - M3: [Figma](https://www.figma.com/design/lWFaH9B1YIkVyy45Cva9yk/M3?node-id=3-2&t=TmPC0BSr2pB0mZjm-1)
 
 ## Architecture 
-- [Architecture]()
+- [Architecture](https://github.com/PlateSwipe/PlateSwipe/wiki/Architecture)
 - [M1 Architecture Diagram](https://www.figma.com/design/lWFaH9B1YIkVyy45Cva9yk/M1?node-id=526-1216&t=JuFdVLhx8xig8xMP-1)
 - [M2 Architecture Diagram](https://www.figma.com/design/lWFaH9B1YIkVyy45Cva9yk/M2?node-id=526-1216&node-type=canvas&t=fDBw9MfgzoPbo8Rt-0)
 - [M3 Architecture Diagram](https://www.figma.com/design/lWFaH9B1YIkVyy45Cva9yk/M3?node-id=526-1216&t=TmPC0BSr2pB0mZjm-1)
