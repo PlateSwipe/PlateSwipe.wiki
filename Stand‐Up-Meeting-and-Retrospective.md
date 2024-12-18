@@ -36,4 +36,5 @@
 - Read additional documentation on fragments to deepen understanding. If challenges persist, seek help from an experienced person or ask for assistance in Ed.
 
 # Documentation of each sprint meeting
-[Excel](https://docs.google.com/spreadsheets/d/1_YqdscxjviX3clh8sITdh-V0cIMyyzJja6QqK2aZu0I/edit?usp=sharing)
+Standup : [Excel](https://docs.google.com/spreadsheets/d/1_YqdscxjviX3clh8sITdh-V0cIMyyzJja6QqK2aZu0I/edit?gid=0#gid=0)
+Team Retrospective : [Excel](https://docs.google.com/spreadsheets/d/1SpvlEGk-IHQuX2-IlUTH8NgY56OOE9X5ZxdCsv4zIk0/edit?gid=2104623826#gid=2104623826)
