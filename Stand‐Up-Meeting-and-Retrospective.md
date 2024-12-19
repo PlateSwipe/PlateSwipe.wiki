@@ -41,10 +41,10 @@ Team Retrospective : [Excel](https://docs.google.com/spreadsheets/d/1SpvlEGk-IHQ
 
 # Personal Retrospective
 
-- Amar Youcef Oubaidollah: https://docs.google.com/spreadsheets/d/1qnRiU44WOIPVAEGWidlAeFj6PyHA6SNhiLdyOEE7nGQ/edit?gid=1879341638#gid=1879341638
-- Bader Adrien: https://docs.google.com/spreadsheets/d/1_p7XGCM3MAm9rSt5yN4nV5tQk_7xEjwRuiAY6a_yxtw/edit?gid=1879341638#gid=1879341638
-- Cadet André William: https://docs.google.com/spreadsheets/d/1NHm6tvHs1VICTzynu8ePEhaxPeba073Wx3dSfKh6o2A/edit?gid=1879341638#gid=1879341638
-- El Madhi Anas: https://docs.google.com/spreadsheets/d/1J3OZJLkmaB1yeh6_H109_X2qnI_N661DKtuouRbDaa4/edit?gid=1879341638#gid=1879341638
-- Hübner Erik: https://docs.google.com/spreadsheets/d/10SvduT-iNjXCqLS67ll7n2O9VwtmbBB1tYXBku7jQl4/edit?gid=1879341638#gid=1879341638
-- Petre Richard Alexandru: https://docs.google.com/spreadsheets/d/1U_j5Jq0hgny1u4tM_ZmFW-FUDSlLH2k-nJzVH8KgFs8/edit?gid=1879341638#gid=1879341638
-- Vifian Ylan Anouar: https://docs.google.com/spreadsheets/d/1QEWbjJ0_b8SugUwOcmr57XGcJAsAtlKsB6AJERiII4I/edit?gid=1879341638#gid=1879341638
+- [Amar Youcef Oubaidollah](https://docs.google.com/spreadsheets/d/1qnRiU44WOIPVAEGWidlAeFj6PyHA6SNhiLdyOEE7nGQ/edit?gid=1879341638#gid=1879341638)
+- [Bader Adrien](https://docs.google.com/spreadsheets/d/1_p7XGCM3MAm9rSt5yN4nV5tQk_7xEjwRuiAY6a_yxtw/edit?gid=1879341638#gid=1879341638)
+- [Cadet André William](https://docs.google.com/spreadsheets/d/1NHm6tvHs1VICTzynu8ePEhaxPeba073Wx3dSfKh6o2A/edit?gid=1879341638#gid=1879341638)
+- [El Madhi Anas](https://docs.google.com/spreadsheets/d/1J3OZJLkmaB1yeh6_H109_X2qnI_N661DKtuouRbDaa4/edit?gid=1879341638#gid=1879341638)
+- [Hübner Erik](https://docs.google.com/spreadsheets/d/10SvduT-iNjXCqLS67ll7n2O9VwtmbBB1tYXBku7jQl4/edit?gid=1879341638#gid=1879341638)
+- [Petre Richard Alexandru](https://docs.google.com/spreadsheets/d/1U_j5Jq0hgny1u4tM_ZmFW-FUDSlLH2k-nJzVH8KgFs8/edit?gid=1879341638#gid=1879341638)
+- [Vifian Ylan Anouar](https://docs.google.com/spreadsheets/d/1QEWbjJ0_b8SugUwOcmr57XGcJAsAtlKsB6AJERiII4I/edit?gid=1879341638#gid=1879341638)
