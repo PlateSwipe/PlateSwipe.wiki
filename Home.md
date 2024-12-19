@@ -9,7 +9,7 @@ Welcome to the PlateSwipe wiki!
 ## Organisation
 - [Scrum Board](https://github.com/PlateSwipe/PlateSwipe/wiki/Using-the-Scrum-Board)
 - [Time Budget Example](https://github.com/PlateSwipe/PlateSwipe/wiki/Time-Budget-Example)
-- [Stand-up Meeting](https://github.com/PlateSwipe/PlateSwipe/wiki/Stand%E2%80%90Up-Meeting) 
+- [Stand-up Meeting](https://github.com/PlateSwipe/PlateSwipe/wiki/Stand%E2%80%90Up-Meeting-and-Retrospective#documentation-of-each-sprint-meeting) 
 ## Users
 - [Persona](https://github.com/PlateSwipe/PlateSwipe/wiki/Persona)
 - [User Stories](https://github.com/PlateSwipe/PlateSwipe/wiki/User-Stories)
